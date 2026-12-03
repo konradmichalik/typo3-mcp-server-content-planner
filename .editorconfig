@@ -13,3 +13,21 @@ trim_trailing_whitespace = false
 
 [*.yml]
 indent_size = 2
+
+# DDEV generated files are not linted
+[/.ddev/**]
+charset = unset
+end_of_line = unset
+insert_final_newline = unset
+trim_trailing_whitespace = unset
+indent_style = unset
+indent_size = unset
+
+# Acceptance fixtures are not linted
+[/Tests/Acceptance/Fixtures/**]
+charset = unset
+end_of_line = unset
+insert_final_newline = unset
+trim_trailing_whitespace = unset
+indent_style = unset
+indent_size = unset
