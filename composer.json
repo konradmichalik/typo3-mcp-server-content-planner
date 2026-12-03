@@ -66,6 +66,9 @@
         "post-install-cmd": [
             "@cgl install"
         ],
+        "post-update-cmd": [
+            "@cgl install"
+        ],
         "cgl": "@composer -d Tests/CGL --",
         "test": [
             "@test:functional"
